@@ -19,17 +19,17 @@ pipeline {
         stage('Code Stability Check') {
             steps {
                 echo 'Verifying pipeline execution...'
-                bat 'echo "Python script executed successfully!"'
+                bat 'echo "Python script executed"'
             }
         }
     }
 
     post {
         success {
-            echo 'SUCCESS: CI Pipeline completed successfully!'
+            echo 'SUCCESS: CI Pipeline completed '
         }
         failure {
-            echo 'FAILURE: Pipeline failed. Check build logs.'
+            echo 'FAILURE: Pipeline failed.'
         }
     }
 }
